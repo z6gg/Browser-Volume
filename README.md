@@ -65,7 +65,11 @@ Volume commands go peer to peer over WebRTC. The topic id in the URL is the only
 
 ## License
 
-GPLv3, see LICENSE. PeerJS (MIT) and the QR generator in `extension/` keep their own headers.
+Copyright (C) 2026 z6
+
+Browser Volume is free software under the [GNU General Public License](LICENSE), version 3 or later. You can use, change and share it, and versions you share have to stay open source under the same license. It comes without any warranty.
+
+PeerJS (MIT) and the QR generator in `extension/` keep their own headers.
 
 ---
 
